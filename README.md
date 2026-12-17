@@ -49,8 +49,8 @@ description: 区分团队角色并检查资源授权。
 需要可用的 Docker。从仓库根目录执行：
 
 ```bash
-bash script/build-manual-image.sh 2026.11.17-docs.1
-docker save -o glowlink-docs-2026.11.17-docs.1.tar glowlink-docs:2026.11.17-docs.1
+bash script/build-manual-image.sh 2.0.0-20261117-rc5
+docker save -o glowlink-docs-2.0.0-20261117-rc5.tar glowlink-docs:2.0.0-20261117-rc5
 ```
 
 构建机准备好 Node 依赖和 Docker 基础镜像后即可打包。修订号会显示在手册侧栏。交付方验收后在部署仓库的 `.images` 登记标签，手册继续由平台网关的 `/manual` 提供访问。
