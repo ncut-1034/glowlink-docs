@@ -1,6 +1,9 @@
 {
   "title": "聊天",
   "pages": [
-    "first-conversation"
+    "start",
+    "read-answer",
+    "file-chat",
+    "control"
   ]
 }

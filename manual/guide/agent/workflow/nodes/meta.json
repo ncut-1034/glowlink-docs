@@ -1,9 +1,8 @@
 {
   "title": "节点教程",
   "pages": [
-    "dataset_search",
-    "ai_chat",
-    "tfswitch",
-    "..."
+    "basics",
+    "interaction",
+    "execution"
   ]
 }

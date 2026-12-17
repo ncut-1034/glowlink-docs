@@ -1,8 +1,14 @@
 {
   "title": "智能体",
   "pages": [
-    "knowledge",
+    "create-agent",
+    "config-agent",
+    "vm-files",
+    "debug",
+    "publish",
+    "scenarios",
+    "runtime",
     "workflow",
-    "scenarios"
+    "limits"
   ]
 }

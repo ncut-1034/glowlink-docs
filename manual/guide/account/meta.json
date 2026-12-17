@@ -1,10 +1,10 @@
 {
   "title": "我的",
   "pages": [
-    "teams",
-    "permissions",
+    "profile",
+    "memory",
     "models",
-    "usage",
-    "access"
+    "apikey",
+    "language"
   ]
 }

@@ -1,7 +1,12 @@
 {
   "title": "代码",
   "pages": [
-    "update",
-    "search"
+    "import",
+    "overview",
+    "graph",
+    "wiki",
+    "search",
+    "impact",
+    "manage"
   ]
 }

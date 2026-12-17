@@ -1,0 +1,12 @@
+{
+  "title": "管理员",
+  "pages": [
+    "team",
+    "supervision",
+    "permissions",
+    "models",
+    "tools",
+    "audit",
+    "license"
+  ]
+}

@@ -31,9 +31,125 @@ const config: NextConfig = {
         destination: '/zh-CN/guide/agent/workflow/general/:path*',
         permanent: false
       },
+      // 工作流节点文档合并后的旧路径重定向
       {
-        source: '/zh-CN/guide/admin/:path+',
-        destination: '/zh-CN/guide/account/:path*',
+        source: '/zh-CN/guide/agent/workflow/nodes/ai_chat',
+        destination: '/zh-CN/guide/agent/workflow/nodes/basics',
+        permanent: false
+      },
+      {
+        source: '/zh-CN/guide/agent/workflow/nodes/dataset_search',
+        destination: '/zh-CN/guide/agent/workflow/nodes/basics',
+        permanent: false
+      },
+      {
+        source: '/zh-CN/guide/agent/workflow/nodes/question_classify',
+        destination: '/zh-CN/guide/agent/workflow/nodes/basics',
+        permanent: false
+      },
+      {
+        source: '/zh-CN/guide/agent/workflow/nodes/content_extract',
+        destination: '/zh-CN/guide/agent/workflow/nodes/basics',
+        permanent: false
+      },
+      {
+        source: '/zh-CN/guide/agent/workflow/nodes/tool',
+        destination: '/zh-CN/guide/agent/workflow/nodes/basics',
+        permanent: false
+      },
+      {
+        source: '/zh-CN/guide/agent/workflow/nodes/user-selection',
+        destination: '/zh-CN/guide/agent/workflow/nodes/interaction',
+        permanent: false
+      },
+      {
+        source: '/zh-CN/guide/agent/workflow/nodes/form-input',
+        destination: '/zh-CN/guide/agent/workflow/nodes/interaction',
+        permanent: false
+      },
+      {
+        source: '/zh-CN/guide/agent/workflow/nodes/http',
+        destination: '/zh-CN/guide/agent/workflow/nodes/execution',
+        permanent: false
+      },
+      {
+        source: '/zh-CN/guide/agent/workflow/nodes/reply',
+        destination: '/zh-CN/guide/agent/workflow/nodes/execution',
+        permanent: false
+      },
+      {
+        source: '/zh-CN/guide/agent/workflow/nodes/tfswitch',
+        destination: '/zh-CN/guide/agent/workflow/nodes/execution',
+        permanent: false
+      },
+      {
+        source: '/zh-CN/guide/agent/workflow/nodes/text_editor',
+        destination: '/zh-CN/guide/agent/workflow/nodes/execution',
+        permanent: false
+      },
+      {
+        source: '/zh-CN/guide/agent/workflow/nodes/variable_update',
+        destination: '/zh-CN/guide/agent/workflow/nodes/execution',
+        permanent: false
+      },
+      {
+        source: '/zh-CN/guide/agent/workflow/nodes/code_run',
+        destination: '/zh-CN/guide/agent/workflow/nodes/execution',
+        permanent: false
+      },
+      {
+        source: '/zh-CN/guide/agent/workflow/nodes/loop',
+        destination: '/zh-CN/guide/agent/workflow/nodes/execution',
+        permanent: false
+      },
+      {
+        source: '/zh-CN/guide/agent/workflow/nodes/loop_run',
+        destination: '/zh-CN/guide/agent/workflow/nodes/execution',
+        permanent: false
+      },
+      {
+        source: '/zh-CN/guide/agent/workflow/nodes/parallel_run',
+        destination: '/zh-CN/guide/agent/workflow/nodes/execution',
+        permanent: false
+      },
+      {
+        source: '/zh-CN/guide/agent/workflow/nodes/sandbox-v2',
+        destination: '/zh-CN/guide/agent/workflow/nodes/execution',
+        permanent: false
+      },
+      {
+        source: '/zh-CN/guide/agent/workflow/nodes/document_parse',
+        destination: '/zh-CN/guide/agent/workflow/nodes/execution',
+        permanent: false
+      },
+      {
+        source: '/zh-CN/guide/agent/workflow/nodes/custom_feedback',
+        destination: '/zh-CN/guide/agent/workflow/nodes',
+        permanent: false
+      },
+      {
+        source: '/zh-CN/guide/agent/workflow/nodes/knowledge_base_search_merge',
+        destination: '/zh-CN/guide/agent/workflow/nodes',
+        permanent: false
+      },
+      {
+        source: '/zh-CN/openapi/share',
+        destination: '/zh-CN/guide/agent/publish',
+        permanent: false
+      },
+      {
+        source: '/zh-CN/guide/build/skill/:path*',
+        destination: '/zh-CN/guide/skill',
+        permanent: false
+      },
+      {
+        source: '/zh-CN/guide/version/cloud/terms',
+        destination: '/zh-CN/guide/appendix/terms',
+        permanent: false
+      },
+      {
+        source: '/zh-CN/guide/version/cloud/privacy',
+        destination: '/zh-CN/guide/appendix/privacy',
         permanent: false
       }
     ];

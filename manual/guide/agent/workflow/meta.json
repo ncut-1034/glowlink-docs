@@ -1,7 +1,11 @@
 {
   "title": "工作流",
   "pages": [
+    "canvas",
+    "run",
+    "app-config",
+    "transfer",
     "nodes",
-    "general"
+    "limits"
   ]
 }

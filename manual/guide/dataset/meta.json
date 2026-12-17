@@ -1,9 +1,16 @@
 {
   "title": "知识库",
   "pages": [
+    "create",
     "import",
+    "parameters",
     "training",
+    "search-test",
+    "cite",
     "wiki",
-    "search-test"
+    "manage",
+    "transfer",
+    "collab",
+    "limits"
   ]
 }

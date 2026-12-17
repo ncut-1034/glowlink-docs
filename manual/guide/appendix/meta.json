@@ -1,0 +1,14 @@
+{
+  "title": "附录",
+  "pages": [
+    "rag",
+    "retrieve",
+    "agent-runtime",
+    "workflow-vars",
+    "glossary",
+    "limits",
+    "symptoms",
+    "terms",
+    "privacy"
+  ]
+}

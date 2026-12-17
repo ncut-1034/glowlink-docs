@@ -3,11 +3,16 @@
   "pages": [
     "getting-started",
     "quick-start",
+    "basics",
     "chat",
     "agent",
+    "skill",
+    "tools",
     "code",
     "dataset",
-    "account"
+    "account",
+    "admin",
+    "appendix"
   ],
   "root": true
 }
